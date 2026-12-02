@@ -1,0 +1,9 @@
+[
+{"experiment_id": 101, "name": "Temperature stability", "researcher": "Olena Ivanenko", "parameter": "temperature", "value": 22.4, "unit": "C", "date": "2026-11-10"},
+{"experiment_id": 102, "name": "Voltage response", "researcher": "Andrii Petrenko", "parameter": "voltage", "value": 5.05, "unit": "V", "date": "2026-11-11"},
+{"experiment_id": 103, "name": "Pressure trend", "researcher": "Olena Ivanenko", "parameter": "pressure", "value": 101.3, "unit": "kPa", "date": "2026-11-12"},
+{"experiment_id": 104, "name": "Temperature rise", "researcher": "Iryna Koval", "parameter": "temperature", "value": 23.1, "unit": "C", "date": "2026-11-13"},
+{"experiment_id": 108, "name": "Voltage backup", "researcher": "Olena Ivanenko", "parameter": "voltage", "value": 4.95, "unit": "V", "date": "2026-11-16"},
+{"experiment_id": 109, "name": "Pressure check", "researcher": "Iryna Koval", "parameter": "pressure", "value": 100.8, "unit": "kPa", "date": "2026-11-17"},
+{"experiment_id": 110, "name": "Zero measurement", "researcher": "Andrii Petrenko", "parameter": "temperature", "value": 0.0, "unit": "C", "date": "2026-11-18"}
+]

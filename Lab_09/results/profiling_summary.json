@@ -1,0 +1,11 @@
+{
+  "mean": 49.94431326966822,
+  "ncalls": 1,
+  "tottime": 0.013023900000000001,
+  "cumtime": 0.013026600000000001,
+  "profile_path": "results\\cprofile_top20.txt",
+  "timeit_python_s": 0.012949500000104308,
+  "timeit_numpy_s": 0.0031522400000540073,
+  "python_peak_mib": 0.0001220703125,
+  "numpy_peak_mib": 1.5279607772827148
+}

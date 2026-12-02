@@ -1,0 +1,9 @@
+experiment,method,records,workers,median_s,min_s,max_s,speedup,verified
+worker_scaling,ThreadPool,100000,1,0.0087248,0.0069464,0.0105032,,True
+worker_scaling,ThreadPool,100000,2,0.0071702,0.0059951,0.0083453,,True
+worker_scaling,ThreadPool,100000,4,0.0063468,0.0061825,0.0065111,,True
+worker_scaling,ThreadPool,100000,8,0.00610585,0.0059966,0.0062151,,True
+worker_scaling,ProcessPool,100000,1,0.2281338,0.2274444,0.2288232,,True
+worker_scaling,ProcessPool,100000,2,0.2607516,0.2605434,0.2609598,,True
+worker_scaling,ProcessPool,100000,4,0.30374325,0.2766268,0.3308597,,True
+worker_scaling,ProcessPool,100000,8,0.38983325,0.3693668,0.4102997,,True

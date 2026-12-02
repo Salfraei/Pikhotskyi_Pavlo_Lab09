@@ -1,0 +1,10 @@
+experiment,method,records,workers,median_s,min_s,max_s,speedup,verified
+cpu_bound,Sequential,6000,1,0.08160474,0.07901214,0.08419735,1.0,True
+cpu_bound,ThreadPool,6000,1,0.08173198,0.08034453,0.08311943,0.998,True
+cpu_bound,ThreadPool,6000,2,0.08168211,0.08149861,0.08186561,0.999,True
+cpu_bound,ThreadPool,6000,4,0.08352,0.08292797,0.08411204,0.977,True
+cpu_bound,ThreadPool,6000,8,0.08338145,0.0833499,0.08341299,0.979,True
+cpu_bound,ProcessPool,6000,1,0.09571481,0.08842237,0.10300726,0.853,True
+cpu_bound,ProcessPool,6000,2,0.05388553,0.05116913,0.05660193,1.514,True
+cpu_bound,ProcessPool,6000,4,0.03467233,0.03156189,0.03778276,2.354,True
+cpu_bound,ProcessPool,6000,8,0.04704074,0.04514909,0.04893238,1.735,True

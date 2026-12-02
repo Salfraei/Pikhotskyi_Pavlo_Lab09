@@ -1,0 +1,13 @@
+   10000  Python loops     0.00095 s  1.0x
+   10000  ThreadPool       0.00144 s  0.657x
+   10000  ProcessPool      0.01703 s  0.056x
+   10000  NumPy            0.00041 s  2.327x
+  100000  Python loops     0.00995 s  1.0x
+  100000  ThreadPool       0.00763 s  1.304x
+  100000  ProcessPool      0.03035 s  0.328x
+  100000  NumPy            0.00267 s  3.722x
+  500000  Python loops     0.04663 s  1.0x
+  500000  ThreadPool       0.03344 s  1.394x
+  500000  ProcessPool      0.08003 s  0.583x
+  500000  NumPy            0.01407 s  3.313x
+Результати benchmark: results/performance_summary.json

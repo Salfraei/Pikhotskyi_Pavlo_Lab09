@@ -1,0 +1,369 @@
+{
+  "variant": 15,
+  "domain": "scientific experiments",
+  "statistics": [
+    {
+      "experiment": "statistics",
+      "method": "Python loops",
+      "records": 10000,
+      "workers": 1,
+      "median_s": 0.00094775,
+      "min_s": 0.00094042,
+      "max_s": 0.00095508,
+      "speedup": 1.0,
+      "verified": true
+    },
+    {
+      "experiment": "statistics",
+      "method": "ThreadPool",
+      "records": 10000,
+      "workers": 4,
+      "median_s": 0.00144304,
+      "min_s": 0.00097087,
+      "max_s": 0.0019152,
+      "speedup": 0.657,
+      "verified": true
+    },
+    {
+      "experiment": "statistics",
+      "method": "ProcessPool",
+      "records": 10000,
+      "workers": 4,
+      "median_s": 0.01703235,
+      "min_s": 0.01633319,
+      "max_s": 0.0177315,
+      "speedup": 0.056,
+      "verified": true
+    },
+    {
+      "experiment": "statistics",
+      "method": "NumPy",
+      "records": 10000,
+      "workers": 1,
+      "median_s": 0.00040736,
+      "min_s": 0.00025316,
+      "max_s": 0.00056155,
+      "speedup": 2.327,
+      "verified": true
+    },
+    {
+      "experiment": "statistics",
+      "method": "Python loops",
+      "records": 100000,
+      "workers": 1,
+      "median_s": 0.0099467,
+      "min_s": 0.00978876,
+      "max_s": 0.01010464,
+      "speedup": 1.0,
+      "verified": true
+    },
+    {
+      "experiment": "statistics",
+      "method": "ThreadPool",
+      "records": 100000,
+      "workers": 4,
+      "median_s": 0.00762814,
+      "min_s": 0.00596878,
+      "max_s": 0.0092875,
+      "speedup": 1.304,
+      "verified": true
+    },
+    {
+      "experiment": "statistics",
+      "method": "ProcessPool",
+      "records": 100000,
+      "workers": 4,
+      "median_s": 0.0303467,
+      "min_s": 0.02898709,
+      "max_s": 0.03170632,
+      "speedup": 0.328,
+      "verified": true
+    },
+    {
+      "experiment": "statistics",
+      "method": "NumPy",
+      "records": 100000,
+      "workers": 1,
+      "median_s": 0.00267216,
+      "min_s": 0.00241748,
+      "max_s": 0.00292684,
+      "speedup": 3.722,
+      "verified": true
+    },
+    {
+      "experiment": "statistics",
+      "method": "Python loops",
+      "records": 500000,
+      "workers": 1,
+      "median_s": 0.04662553,
+      "min_s": 0.04629573,
+      "max_s": 0.04695533,
+      "speedup": 1.0,
+      "verified": true
+    },
+    {
+      "experiment": "statistics",
+      "method": "ThreadPool",
+      "records": 500000,
+      "workers": 4,
+      "median_s": 0.03343652,
+      "min_s": 0.03024784,
+      "max_s": 0.03662519,
+      "speedup": 1.394,
+      "verified": true
+    },
+    {
+      "experiment": "statistics",
+      "method": "ProcessPool",
+      "records": 500000,
+      "workers": 4,
+      "median_s": 0.08002848,
+      "min_s": 0.07759953,
+      "max_s": 0.08245742,
+      "speedup": 0.583,
+      "verified": true
+    },
+    {
+      "experiment": "statistics",
+      "method": "NumPy",
+      "records": 500000,
+      "workers": 1,
+      "median_s": 0.0140745,
+      "min_s": 0.01385441,
+      "max_s": 0.01429458,
+      "speedup": 3.313,
+      "verified": true
+    }
+  ],
+  "worker_scaling": [
+    {
+      "experiment": "worker_scaling",
+      "method": "ThreadPool",
+      "records": 100000,
+      "workers": 1,
+      "median_s": 0.00597981,
+      "min_s": 0.00539319,
+      "max_s": 0.00656644,
+      "speedup": null,
+      "verified": true
+    },
+    {
+      "experiment": "worker_scaling",
+      "method": "ThreadPool",
+      "records": 100000,
+      "workers": 2,
+      "median_s": 0.00724813,
+      "min_s": 0.00703378,
+      "max_s": 0.00746248,
+      "speedup": null,
+      "verified": true
+    },
+    {
+      "experiment": "worker_scaling",
+      "method": "ThreadPool",
+      "records": 100000,
+      "workers": 4,
+      "median_s": 0.00635944,
+      "min_s": 0.00584433,
+      "max_s": 0.00687454,
+      "speedup": null,
+      "verified": true
+    },
+    {
+      "experiment": "worker_scaling",
+      "method": "ThreadPool",
+      "records": 100000,
+      "workers": 8,
+      "median_s": 0.0061798,
+      "min_s": 0.0060758,
+      "max_s": 0.00628379,
+      "speedup": null,
+      "verified": true
+    },
+    {
+      "experiment": "worker_scaling",
+      "method": "ProcessPool",
+      "records": 100000,
+      "workers": 1,
+      "median_s": 0.01958993,
+      "min_s": 0.01919199,
+      "max_s": 0.01998786,
+      "speedup": null,
+      "verified": true
+    },
+    {
+      "experiment": "worker_scaling",
+      "method": "ProcessPool",
+      "records": 100000,
+      "workers": 2,
+      "median_s": 0.01832989,
+      "min_s": 0.01675509,
+      "max_s": 0.01990468,
+      "speedup": null,
+      "verified": true
+    },
+    {
+      "experiment": "worker_scaling",
+      "method": "ProcessPool",
+      "records": 100000,
+      "workers": 4,
+      "median_s": 0.02464366,
+      "min_s": 0.02269496,
+      "max_s": 0.02659235,
+      "speedup": null,
+      "verified": true
+    },
+    {
+      "experiment": "worker_scaling",
+      "method": "ProcessPool",
+      "records": 100000,
+      "workers": 8,
+      "median_s": 0.03263287,
+      "min_s": 0.03158051,
+      "max_s": 0.03368523,
+      "speedup": null,
+      "verified": true
+    }
+  ],
+  "cpu_bound": [
+    {
+      "experiment": "cpu_bound",
+      "method": "Sequential",
+      "records": 6000,
+      "workers": 1,
+      "median_s": 0.08160474,
+      "min_s": 0.07901214,
+      "max_s": 0.08419735,
+      "speedup": 1.0,
+      "verified": true
+    },
+    {
+      "experiment": "cpu_bound",
+      "method": "ThreadPool",
+      "records": 6000,
+      "workers": 1,
+      "median_s": 0.08173198,
+      "min_s": 0.08034453,
+      "max_s": 0.08311943,
+      "speedup": 0.998,
+      "verified": true
+    },
+    {
+      "experiment": "cpu_bound",
+      "method": "ThreadPool",
+      "records": 6000,
+      "workers": 2,
+      "median_s": 0.08168211,
+      "min_s": 0.08149861,
+      "max_s": 0.08186561,
+      "speedup": 0.999,
+      "verified": true
+    },
+    {
+      "experiment": "cpu_bound",
+      "method": "ThreadPool",
+      "records": 6000,
+      "workers": 4,
+      "median_s": 0.08352,
+      "min_s": 0.08292797,
+      "max_s": 0.08411204,
+      "speedup": 0.977,
+      "verified": true
+    },
+    {
+      "experiment": "cpu_bound",
+      "method": "ThreadPool",
+      "records": 6000,
+      "workers": 8,
+      "median_s": 0.08338145,
+      "min_s": 0.0833499,
+      "max_s": 0.08341299,
+      "speedup": 0.979,
+      "verified": true
+    },
+    {
+      "experiment": "cpu_bound",
+      "method": "ProcessPool",
+      "records": 6000,
+      "workers": 1,
+      "median_s": 0.09571481,
+      "min_s": 0.08842237,
+      "max_s": 0.10300726,
+      "speedup": 0.853,
+      "verified": true
+    },
+    {
+      "experiment": "cpu_bound",
+      "method": "ProcessPool",
+      "records": 6000,
+      "workers": 2,
+      "median_s": 0.05388553,
+      "min_s": 0.05116913,
+      "max_s": 0.05660193,
+      "speedup": 1.514,
+      "verified": true
+    },
+    {
+      "experiment": "cpu_bound",
+      "method": "ProcessPool",
+      "records": 6000,
+      "workers": 4,
+      "median_s": 0.03467233,
+      "min_s": 0.03156189,
+      "max_s": 0.03778276,
+      "speedup": 2.354,
+      "verified": true
+    },
+    {
+      "experiment": "cpu_bound",
+      "method": "ProcessPool",
+      "records": 6000,
+      "workers": 8,
+      "median_s": 0.04704074,
+      "min_s": 0.04514909,
+      "max_s": 0.04893238,
+      "speedup": 1.735,
+      "verified": true
+    }
+  ],
+  "io_bound": [
+    {
+      "method": "Sequential I/O",
+      "files": 8,
+      "records": 24000,
+      "median_s": 0.03327699,
+      "min_s": 0.03273172,
+      "max_s": 0.03426525
+    },
+    {
+      "method": "ThreadPool I/O",
+      "files": 8,
+      "records": 24000,
+      "median_s": 0.0399132,
+      "min_s": 0.03892926,
+      "max_s": 0.04029857
+    }
+  ],
+  "cache": {
+    "cold_s": 0.0011094920009782072,
+    "warm_s": 2.713999492698349e-06,
+    "hits": 1,
+    "misses": 2,
+    "version_before": 5000,
+    "version_after": 5001,
+    "old_average": 50.34517778045956,
+    "new_average": 50.70430712623125,
+    "invalidated": true
+  },
+  "profiling": {
+    "mean": 49.94431326966822,
+    "ncalls": 1,
+    "tottime": 0.011610431000000001,
+    "cumtime": 0.011612774000000001,
+    "profile_path": "results/cprofile_top20.txt",
+    "timeit_python_s": 0.00976365819988132,
+    "timeit_numpy_s": 0.0024890259999665433,
+    "python_peak_mib": 0.00011444091796875,
+    "numpy_peak_mib": 1.5275726318359375
+  }
+}

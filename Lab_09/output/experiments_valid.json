@@ -1,0 +1,9 @@
+[
+{"experiment_id": 101, "name": "Temperature stability", "researcher": "Olena Ivanenko", "parameter": "temperature", "result": 22.4, "date": "2026-11-10"},
+{"experiment_id": 101, "name": "Temperature stability", "researcher": "Olena Ivanenko", "parameter": "temperature", "result": 23.1, "date": "2026-11-10"},
+{"experiment_id": 102, "name": "Voltage response", "researcher": "Andrii Petrenko", "parameter": "voltage", "result": 5.05, "date": "2026-11-11"},
+{"experiment_id": 103, "name": "Pressure benchmark", "researcher": "Olena Ivanenko", "parameter": "pressure", "result": 101.2, "date": "2026-11-12"},
+{"experiment_id": 104, "name": "Voltage calibration", "researcher": "Iryna Koval", "parameter": "voltage", "result": 4.99, "date": "2026-11-12"},
+{"experiment_id": 108, "name": "Pressure trial", "researcher": "Iryna Koval", "parameter": "pressure", "result": 98.7, "date": "2026-11-14"},
+{"experiment_id": 109, "name": "Final temperature reading", "researcher": "Olena Ivanenko", "parameter": "temperature", "result": 19.8, "date": "2026-11-15"}
+]

@@ -1,0 +1,11 @@
+{
+  "cold_s": 0.0012089999981981236,
+  "warm_s": 2.9000002541579306e-06,
+  "hits": 1,
+  "misses": 2,
+  "version_before": 5000,
+  "version_after": 5001,
+  "old_average": 50.34517778045956,
+  "new_average": 50.70430712623125,
+  "invalidated": true
+}

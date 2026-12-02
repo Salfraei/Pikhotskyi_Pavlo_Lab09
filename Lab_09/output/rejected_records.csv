@@ -1,0 +1,4 @@
+line_number,field,reason
+7,result,result повинен бути числом
+8,parameter,Параметр відсутній у дозволеному переліку
+9,date,Дата повинна відповідати ISO 8601 YYYY-MM-DD
