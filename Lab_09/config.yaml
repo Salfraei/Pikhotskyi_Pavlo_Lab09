@@ -1,0 +1,14 @@
+input:
+  path: data/experiments_lab05.csv
+output:
+  path: output/experiments_valid.json
+  errors_csv: output/rejected_records.csv
+processing:
+  allowed_parameters:
+    - temperature
+    - voltage
+    - pressure
+  skip_invalid: true
+logging:
+  level: INFO
+  path: logs/lab05.log

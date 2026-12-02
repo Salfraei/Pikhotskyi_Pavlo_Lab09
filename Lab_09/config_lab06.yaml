@@ -1,0 +1,8 @@
+input:
+  path: data/experiments_lab06.csv
+output:
+  path: output/experiments_lab06.json
+processing:
+  allowed_parameters: [temperature, voltage, pressure]
+  allowed_units: [C, V, kPa]
+  strict: false
