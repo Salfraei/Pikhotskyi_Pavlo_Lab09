@@ -1,0 +1,11 @@
+experiment_id,name,researcher,parameter,value,unit,date
+101,Temperature stability,Olena Ivanenko,temperature,22.4,C,2026-11-10
+102,Voltage response,Andrii Petrenko,voltage,5.05,V,2026-11-11
+103,Pressure trend,Olena Ivanenko,pressure,101.3,kPa,2026-11-12
+104,Temperature rise,Iryna Koval,temperature,23.1,C,2026-11-13
+105,Invalid value,Olena Ivanenko,voltage,error,V,2026-11-14
+106,Forbidden parameter,Iryna Koval,humidity,65.5,C,2026-11-15
+107,Bad date,Andrii Petrenko,pressure,95.2,kPa,2026-02-30
+108,Voltage backup,Olena Ivanenko,voltage,4.95,V,2026-11-16
+109,Pressure check,Iryna Koval,pressure,100.8,kPa,2026-11-17
+110,Zero measurement,Andrii Petrenko,temperature,0.0,C,2026-11-18

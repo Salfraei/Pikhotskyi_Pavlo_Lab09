@@ -1,0 +1,13 @@
+experiment_id,name,researcher,parameter,result,date
+1,Experiment 1,Olena Koval,temperature,96.524,2026-11-20
+2,Experiment 2,Taras Melnyk,voltage,1.165,2026-11-20
+3,Experiment 3,Olena Koval,temperature,73.599,2026-11-20
+4,Experiment 4,Taras Melnyk,voltage,15.801,2026-11-20
+5,Experiment 5,Olena Koval,temperature,98.634,2026-11-20
+6,Experiment 6,Taras Melnyk,voltage,1.688,2026-11-20
+7,Experiment 7,Olena Koval,temperature,87.949,2026-11-20
+8,Experiment 8,Taras Melnyk,voltage,68.135,2026-11-20
+9,Experiment 9,Olena Koval,temperature,85.734,2026-11-20
+10,Experiment 10,Taras Melnyk,voltage,99.982,2026-11-20
+11,Experiment 11,Olena Koval,temperature,23.972,2026-11-20
+12,Experiment 12,Taras Melnyk,voltage,33.808,2026-11-20
